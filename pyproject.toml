@@ -1,5 +1,5 @@
 [project]
-name = "GEM"
+name = "gem"
 version = "0.1.0"
 description = "A fast implementation of the graph embedding methods (GEM) library"
 readme = "README.md"
